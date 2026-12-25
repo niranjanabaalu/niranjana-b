@@ -1,50 +1,80 @@
-# Hey there! I'm Niranjana B
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Niranjana%20B&fontSize=70&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Developer%20in%20the%20Making&descAlignY=60&descSize=20" width="100%" alt="Niranjana B, web developer in the making"/>
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&center=true&vCenter=true&width=450&lines=Aspiring+Web+Developer;BCA+Graduate+from+Chennai;Frontend+Focus+with+Backend+Foundations;Open+to+Internships+%26+Opportunities"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=BCA+Graduate+from+Chennai;Frontend+Focus%2C+Backend+Foundations;I+build+with+Django+%2B+JavaScript;Open+to+Internships+%26+Entry-Level+Roles" alt="Typing introduction"/>
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/niranjana-balasubramanian-1ab0a4251"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:niranjanab005@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://leetcode.com/u/Niranjana_B/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.hackerrank.com/niranjanabalasu1"><img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black" alt="HackerRank"/></a>
+  <a href="https://auth.geeksforgeeks.org/user/niranjanabalazglw"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
 </p>
 
 ---
 
-##  About Me
+## 👩‍💻 `whoami`
 
--  BCA Graduate from Ethiraj College for Women (2025)
--  Final Year Project: **Art Vault Auctions** – An online Django-based art auction platform
--  Reach me at: [niranjanab005@gmail.com](mailto:niranjanab005@gmail.com)
--  Looking for entry-level roles and internship opportunities in web development
+```python
+class Niranjana:
+    education = "BCA, Ethiraj College for Women (2025)"
+    location  = "Chennai, India"
+    focus     = ["Frontend", "Django backends"]
+    values    = ["Clean design", "Accessibility", "Teamwork"]
 
----
-
-##  Connect with Me
-
-- [LinkedIn](https://linkedin.com/in/niranjana-balasubramanian-1ab0a4251)
-- [HackerRank](https://www.hackerrank.com/niranjanabalasu1)
-- [GeeksforGeeks](https://auth.geeksforgeeks.org/user/niranjanabalazglw)
-- [LeetCode](https://leetcode.com/u/Niranjana_B/)
+    def status(self):
+        return "🟢 Open to internships and entry-level web roles"
+```
 
 ---
 
-##  My Tech Toolbox
+## 🧰 Tech Arsenal
+
+<div align="center">
+
+| 🎨 Frontend | ⚙️ Backend | 🗄️ Database | 💡 Also Know |
+|:---:|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript"/> | <img src="https://skillicons.dev/icons?i=python,django,php" alt="Python, Django, PHP"/> | <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/> | <img src="https://skillicons.dev/icons?i=java,cpp" alt="Java, C++"/> |
+
+</div>
+
+---
+
+## 🚀 Featured Project
+
+### 🎨 Art Vault Auctions
+> *Where artists meet collectors, one bid at a time.*
+
+A Django-based online art auction platform, built as my final year project.
+
+| Feature | What it does |
+|---|---|
+| 🔐 Authentication | User sign-up and login |
+| 🖼️ Listings | Artworks put up for auction |
+| 💰 Bidding | Secure bidding system |
+| 🛠️ Admin | Platform management tools |
+
+---
+
+## 📊 Coding Stats
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,javascript,python,django,mysql,java,php,cpp" alt="Tech Stack" />
+  <img src="https://leetcard.jacoblin.cool/Niranjana_B?theme=radical&font=Fira%20Code" alt="LeetCode stats"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" alt="GitHub streak"/>
 </p>
 
 ---
 
-##  Projects
+<p align="center"><i>"Strive not to be a success, but rather to be of value."</i><br/>Albert Einstein</p>
 
-###  Art Vault Auctions (Major Project)
-An online art auction web application built using Django. It features user authentication, auction listings, secure bidding system, and admin functionalities. A platform to empower artists and art collectors.
+<p align="center">⭐ <b>Like what you see? Let's build something together.</b></p>
 
----
-
-##  Quick Bits
-
-- Collaborative team player, eager to learn and grow.
-- Passionate about clean design, accessibility, and real-world web solutions.
-
----
-
-> "Strive not to be a success, but rather to be of value." – Albert Einstein
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" alt=""/>
+</p>
